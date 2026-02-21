@@ -12,7 +12,7 @@ python-dotenv = "^1.1.0"
 requests = "^2.32.3"
 pydantic = "^2.11.3"
 openai = "^1.75.0"
-langchain-text-splitters = "^0.3.8"
+langchain-text-splitters = "^0.3.9"
 datasets = "^3.5.0"
 huggingface-hub = {extras = ["hf-xet"], version = "^0.30.2"}
 accelerate = "^1.6.0"
